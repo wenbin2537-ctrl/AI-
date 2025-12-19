@@ -1,6 +1,6 @@
 # Ignore build folder
 build/
 bin/
-
+access/config
 # VSCode
 .vscode
