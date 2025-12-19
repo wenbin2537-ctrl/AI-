@@ -1,0 +1,9 @@
+Flask==3.0.0
+paho-mqtt==1.6.1
+PyYAML==6.0.2
+pypng==0.20220715.0
+lz4==4.3.3
+Pillow==10.4.0
+gunicorn==21.2.0
+requests==2.32.3
+APScheduler==3.10.4

@@ -1,0 +1,7 @@
+adcode=341600
+ds=0
+mqtt_state=1
+rad=7
+ru=1
+system_id=ESP
+xua=1

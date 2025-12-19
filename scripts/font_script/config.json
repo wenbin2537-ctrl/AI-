@@ -1,0 +1,47 @@
+{
+	"desc": "构建字体的工具",
+	"outputPath": "output",
+	"fontFileConfigs": [
+		{
+			"fontPath": "./font/AlimamaShuHeiTi-Bold.ttf",
+			"generators": [
+				{
+					"size": 12,
+					"fileName": "font_shuhei_12.c",
+					"symbols": "",
+					"symbolsFile":"font/字库.txt",
+					"bpp": 4,
+					"range": ""
+				},
+				{
+					"size": 15,
+					"fileName": "font_shuhei_15.c",
+					"bpp": 4,
+					"symbols": "",
+					"symbolsFile":"font/chars.txt",
+					"range": ""
+				},
+				{
+					"size": 36,
+					"fileName": "font_shuhei_36.c",
+					"bpp": 4,
+					"symbols": ":",
+					"range": ""
+				}
+			]
+		},
+		{
+			"fontPath": "./font/纳米民文仿宋.ttf",
+			"generators": [
+				{
+					"size": 12,
+					"fileName": "font_nami_12.c",
+					"symbols": "",
+					"symbolsFile":"font/字库.txt",
+					"bpp": 4,
+					"range": ""
+				}
+			]
+		}
+	]
+}

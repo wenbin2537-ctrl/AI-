@@ -1,0 +1,25 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "AI智能相册"
+			}
+		},
+		{ "path": "pages/bind/index", "style": { "navigationBarTitleText": "绑定设备ID" } },
+		{ "path": "pages/album/index", "style": { "navigationBarTitleText": "相册管理" } },
+		{ "path": "pages/notify/index", "style": { "navigationBarTitleText": "提醒事项" } },
+		{ "path": "pages/notify/edit", "style": { "navigationBarTitleText": "编辑提醒" } },
+		{ "path": "pages/message/index", "style": { "navigationBarTitleText": "文字留言" } },
+		{ "path": "pages/env/index", "style": { "navigationBarTitleText": "环境检测" } },
+		{ "path": "pages/geo/index", "style": { "navigationBarTitleText": "地理位置同步" } },
+		{ "path": "pages/online/index", "style": { "navigationBarTitleText": "设备在线状态" } }
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "AI智能相册",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}
